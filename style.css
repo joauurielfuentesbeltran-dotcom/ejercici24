@@ -1,0 +1,79 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'open-sans',sans-serif;
+    background-color:#f4f4f4;
+    color:#333;
+}
+#main-header{
+    background: linear-gradient(to right,#d52b1e,#f9e000,#007943);
+    color:white;
+    padding: 40px;
+    text-align: center;
+    text-shadow: 2px, 2px, 4px ,rgba (0,0,0,0.5);
+}
+#main-header h1{
+    font-family: 'montserrat',sans-serif;
+    font-size: 3rem;
+    letter-spacing: 5px;
+}
+#hero{
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5));
+    height:400px;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    color: white;
+    margin-bottom: 20px;
+}
+.hero-content h2{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.btn-primary{
+    background-color:#f9e000;
+    color: #333;
+    padding: 10px 25px;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn-primary:hover {
+background-color: #D52B1E;
+color: white;
+}
+/* TARJETAS DE REGIONES */
+.regiones {
+display: flex;
+justify-content: space-around;
+padding: 50px;
+gap: 20px;
+}
+.card {
+background-color: white;
+padding: 20px;
+border-radius: 15px;
+width: 30%;
+text-align: center;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+transition: 0.4s;
+border-bottom: 5px solid #007934;
+}
+#card-occidente { border-color: #D52B1E; }
+#card-valles { border-color: #F9E000; }
+#card-oriente { border-color: #007934; }
+.card:hover {
+transform: translateY(-10px);
+box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+background-color: #fffdf0;
+}
+footer {
+background-color: #333;
+color: white;
+padding: 20px;
+text-align: center;
+}
